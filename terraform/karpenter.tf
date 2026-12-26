@@ -10,6 +10,7 @@ module "karpenter" {
   node_iam_role_name            = "${var.cluster_name}-karpenter-node"
 
   create_pod_identity_association = true
+  enable_inline_policy = true
 }
 
 # Lets Terraform install Helm charts into the cluster
